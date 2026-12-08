@@ -1,0 +1,20 @@
+{
+  "name": "repo_context_packager",
+  "package": "repo_context_packager",
+  "version": "1.0.0",
+  "title": "مكتبة repo_context_packager للغة APL",
+  "description": "مكتبة repo_context_packager للغة APL. كلمات عربية للغة APL تلف حزمة repo_context_packager.",
+  "entry": "repo_context_packager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "repo_context_packager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "repo_context_packager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-repo_context_packager"
+}
